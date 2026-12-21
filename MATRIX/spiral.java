@@ -1,5 +1,3 @@
-// Online Java Compiler (Editor)
-// Write and run Java online using this editor.
 import java.util.*;
 class Spiral {
     public static void printspiral(int matrix[][]){
